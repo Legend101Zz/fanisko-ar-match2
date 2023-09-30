@@ -9,3 +9,8 @@ Working notes for fanisko-ar-match2.
 
 ### 2023-07-25
 - Refactor the test fixture so the slow path is only taken when it is needed.
+
+### 2023-09-30
+- Correct the file watcher so the same input no longer produces two different results.
+- Validate the cache key so a truncated input is rejected rather than silently accepted.
+- Tighten the state reset so a failure names the thing that actually failed.
