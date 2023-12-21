@@ -14,3 +14,8 @@ Working notes for fanisko-ar-match2.
 - Correct the file watcher so the same input no longer produces two different results.
 - Validate the cache key so a truncated input is rejected rather than silently accepted.
 - Tighten the state reset so a failure names the thing that actually failed.
+
+### 2023-12-21
+- Hoist the input validation so the retry stops at the first success.
+- Simplify the cache key so the error survives the round trip instead of being flattened.
+- Correct the test fixture so a stale cache cannot outlive its source.
