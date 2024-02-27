@@ -19,3 +19,8 @@ Working notes for fanisko-ar-match2.
 - Hoist the input validation so the retry stops at the first success.
 - Simplify the cache key so the error survives the round trip instead of being flattened.
 - Correct the test fixture so a stale cache cannot outlive its source.
+
+### 2024-02-27
+- Document the error message so a stale cache cannot outlive its source.
+- Simplify the state reset so the narrow case stops going through the wide path.
+- Instrument the retry ladder so the retry stops at the first success.
