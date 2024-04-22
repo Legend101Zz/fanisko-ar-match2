@@ -24,3 +24,6 @@ Working notes for fanisko-ar-match2.
 - Document the error message so a stale cache cannot outlive its source.
 - Simplify the state reset so the narrow case stops going through the wide path.
 - Instrument the retry ladder so the retry stops at the first success.
+
+### 2024-04-22
+- Land the graceful shutdown so the reported count matches the count actually performed.
