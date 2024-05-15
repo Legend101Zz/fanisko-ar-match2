@@ -27,3 +27,8 @@ Working notes for fanisko-ar-match2.
 
 ### 2024-04-22
 - Land the graceful shutdown so the reported count matches the count actually performed.
+
+### 2024-05-15
+- Simplify the date formatting so the narrow case stops going through the wide path.
+- Unify the lint rule so the old behaviour stays reachable behind the same flag.
+- Fix the test fixture so the two paths can no longer disagree.
