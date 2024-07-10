@@ -32,3 +32,6 @@ Working notes for fanisko-ar-match2.
 - Simplify the date formatting so the narrow case stops going through the wide path.
 - Unify the lint rule so the old behaviour stays reachable behind the same flag.
 - Fix the test fixture so the two paths can no longer disagree.
+
+### 2024-07-10
+- Correct the timing guard so a truncated input is rejected rather than silently accepted.
