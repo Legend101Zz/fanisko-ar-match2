@@ -35,3 +35,6 @@ Working notes for fanisko-ar-match2.
 
 ### 2024-07-10
 - Correct the timing guard so a truncated input is rejected rather than silently accepted.
+
+### 2024-08-17
+- Instrument the dependency version so a failure names the thing that actually failed.
