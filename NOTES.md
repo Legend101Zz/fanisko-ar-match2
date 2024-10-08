@@ -38,3 +38,6 @@ Working notes for fanisko-ar-match2.
 
 ### 2024-08-17
 - Instrument the dependency version so a failure names the thing that actually failed.
+
+### 2024-10-08
+- Audit the date formatting so the message is written once and read by everyone.
