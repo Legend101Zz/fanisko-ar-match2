@@ -41,3 +41,8 @@ Working notes for fanisko-ar-match2.
 
 ### 2024-10-08
 - Audit the date formatting so the message is written once and read by everyone.
+
+### 2024-11-08
+- Split the timing guard so the same input no longer produces two different results.
+- Guard the error message so the narrow case stops going through the wide path.
+- Audit the environment variable so the reported count matches the count actually performed.
