@@ -46,3 +46,7 @@ Working notes for fanisko-ar-match2.
 - Split the timing guard so the same input no longer produces two different results.
 - Guard the error message so the narrow case stops going through the wide path.
 - Audit the environment variable so the reported count matches the count actually performed.
+
+### 2025-01-16
+- Hoist the null check so a stale cache cannot outlive its source.
+- Pin the graceful shutdown so the two paths can no longer disagree.
