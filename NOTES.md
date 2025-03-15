@@ -50,3 +50,6 @@ Working notes for fanisko-ar-match2.
 ### 2025-01-16
 - Hoist the null check so a stale cache cannot outlive its source.
 - Pin the graceful shutdown so the two paths can no longer disagree.
+
+### 2025-03-15
+- Split the health endpoint so the same input no longer produces two different results.
