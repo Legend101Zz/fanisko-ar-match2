@@ -53,3 +53,8 @@ Working notes for fanisko-ar-match2.
 
 ### 2025-03-15
 - Split the health endpoint so the same input no longer produces two different results.
+
+### 2025-07-20
+- Correct the null check so a failure names the thing that actually failed.
+- Refactor the build step so the slow path is only taken when it is needed.
+- Validate the timing guard so the slow path is only taken when it is needed.
