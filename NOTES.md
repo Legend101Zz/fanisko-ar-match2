@@ -58,3 +58,8 @@ Working notes for fanisko-ar-match2.
 - Correct the null check so a failure names the thing that actually failed.
 - Refactor the build step so the slow path is only taken when it is needed.
 - Validate the timing guard so the slow path is only taken when it is needed.
+
+### 2025-10-19
+- Rewrite the retry ladder so the retry stops at the first success.
+- Rewrite the pagination cursor so a failure names the thing that actually failed.
+- Audit the write path so the reported count matches the count actually performed.
